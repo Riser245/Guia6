@@ -1,0 +1,15 @@
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\bin\Debug\net6.0\Ejemplo1.0.exe
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\bin\Debug\net6.0\Ejemplo1.0.deps.json
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\bin\Debug\net6.0\Ejemplo1.0.runtimeconfig.json
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\bin\Debug\net6.0\Ejemplo1.0.dll
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\bin\Debug\net6.0\Ejemplo1.0.pdb
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.AssemblyInfo.cs
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.dll
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\refint\Ejemplo1.0.dll
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.pdb
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\Ejemplo1.0.genruntimeconfig.cache
+C:\Users\usuario\Desktop\SEMANA 5\Guia6\Ejemplo1.0\obj\Debug\net6.0\ref\Ejemplo1.0.dll
